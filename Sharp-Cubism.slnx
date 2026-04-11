@@ -3,6 +3,5 @@
     <File Path=".editorconfig" />
   </Folder>
   <Project Path="Sharp-Cubism.AutoGen/Sharp-Cubism.AutoGen.csproj" />
-  <Project Path="Sharp-Cubism.Framework/Sharp-Cubism.Framework.csproj" />
   <Project Path="Sharp-Cubism/Sharp-Cubism.csproj" />
 </Solution>
